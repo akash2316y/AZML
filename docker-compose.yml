@@ -49,4 +49,4 @@ services:
       - DOWNLOAD_DIR=/usr/src/app/downloads/
 
     env_file:
-      - .env
+      - config.env
